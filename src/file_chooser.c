@@ -180,7 +180,7 @@ int file_choose(const char *start_path, char *chosen_file, const char *title, co
 					dir_up(cur_path);
 				} else {
 					char new_path[PATH_MAX];
-					sprintf(new_path, "%s/%s", cur_path, entry->name);
+					sprintf(new_path, "%s%s/", cur_path, entry->name);
 					strcpy(cur_path, new_path);
 				}
 				file_list_empty(&list);

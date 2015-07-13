@@ -36,7 +36,7 @@ int main()
 	vita2d_set_clear_color(RGBA8(0x40, 0x40, 0x40, 0xFF));
 
 	while (1) {
-		strcpy(current_dir, "cache0:/VitaDefilerClient/Documents");
+		strcpy(current_dir, "cache0:/VitaDefilerClient/Documents/");
 
 		file_choose(
 			current_dir,
